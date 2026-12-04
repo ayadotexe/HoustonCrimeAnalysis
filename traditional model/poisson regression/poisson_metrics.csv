@@ -1,0 +1,17 @@
+group,split,model,MAE,RMSE
+Overall,Validation (2025),Baseline (per-beat train mean),1.896137942673905,2.3792771968369997
+10H50 (UH),Validation (2025),Baseline (per-beat train mean),2.212444094399595,2.726554594038463
+10H60 (TSU),Validation (2025),Baseline (per-beat train mean),2.1022699783409746,2.5507586579358152
+10H80 (Rice),Validation (2025),Baseline (per-beat train mean),1.3736997552811454,1.7442506278797267
+Overall,Validation (2025),Poisson regression,1.8966103626784006,2.359868993271311
+10H50 (UH),Validation (2025),Poisson regression,2.2057414967277653,2.7141708318212636
+10H60 (TSU),Validation (2025),Poisson regression,2.0707215914445816,2.4981957193385083
+10H80 (Rice),Validation (2025),Poisson regression,1.4133679998628548,1.7604658019341015
+Overall,Test (Jan-Jun 2026),Baseline (per-beat train mean),2.1685290858830513,2.6356518189764935
+10H50 (UH),Test (Jan-Jun 2026),Baseline (per-beat train mean),2.2516818496375373,2.8162121531064424
+10H60 (TSU),Test (Jan-Jun 2026),Baseline (per-beat train mean),2.7211476283934783,3.0880544794370626
+10H80 (Rice),Test (Jan-Jun 2026),Baseline (per-beat train mean),1.5327577796181382,1.8365321051771906
+Overall,Test (Jan-Jun 2026),Poisson regression,2.1712138152027514,2.645375680843738
+10H50 (UH),Test (Jan-Jun 2026),Poisson regression,2.227135666008245,2.827508167681995
+10H60 (TSU),Test (Jan-Jun 2026),Poisson regression,2.726799968088885,3.0909887226705934
+10H80 (Rice),Test (Jan-Jun 2026),Poisson regression,1.5597058115111242,1.856077518966606
